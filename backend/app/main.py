@@ -6,7 +6,7 @@ from typing import Annotated
 
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
-from db.session import get_db
+from app.db.session import get_db
 
 
 # app = FastAPI(title="Job Tracker")
